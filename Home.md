@@ -69,7 +69,7 @@ Now run the database (and any other services we may have added):
 docker-compose up
 ```
 
-That should leave PostgreSQL running on port 10401 (see [Port allocation](#port-allocation)). The credentials can be found in [`docker-compose.yml`](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml)
+That should leave PostgreSQL running on port 10401. The credentials can be found in [`docker-compose.yml`](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml)
 
 Create the databases:
 
@@ -106,21 +106,6 @@ Now run the server in development mode:
 Once that's done starting up, you can go to http://localhost:10400 and you'll see your local version of RecruitesWTF running.
 
 `bin/dev` is a script that runs two commands using [foreman](https://github.com/ddollar/foreman) and reading [Procfile.dev](https://github.com/flexpointtech/repeater_world/blob/main/Procfile.dev), one is `rails server` which runs Rails itself and the other one is `rake tailwindcss:watch` which compiles the [TailwindCSS](https://tailwindcss.com/) CSS as you change them. The latter is technically not needed if you are not changing CSS, but we all forget to start it and spent half an hour wondering why the margin is not getting wider.
-
-## RubyMine
-
-If you are using RubyMine, most of those common commands are accessible on the run menu:
-
-![](https://flexpointtech-github-wiki.s3.amazonaws.com/ww3/run+menu.png)
-
-In RubyMine, it's recommended you run the Rails server separate from the TailwindCSS processing, because then you can attach an interactive debugger to the Rails server, which is very convenient.
-
-# Port allocation
-
-Between [10400 and 10499](https://github.com/flexpointtech/flexpointtech/wiki/Port-allocation).
-
-* 10400: web server, Rails, as in https://localhost:10000
-* 10401: PostgreSQL
 
 # Environment Variables
 
