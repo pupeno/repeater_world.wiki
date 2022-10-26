@@ -1,0 +1,173 @@
+Group No,Group Name,Name,Sub Name,Repeater Call Sign,Gateway Call Sign,Frequency,Dup,Offset,Mode,TONE,Repeater Tone,RPT1USE,Position,Latitude,Longitude,UTC Offset
+1,United Kingdom,Richmond,United K,MB6RY,,144.812500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Exact,51.461300,-0.303733,--:--
+1,United Kingdom,Sleaford,United K,MB6SL,,144.812500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,53.000300,-0.409650,--:--
+1,United Kingdom,Birkenhead,United K,MB6BH C,MB6BH G,144.825000,DUP-,0.600000,DV,,,YES,Exact,53.388817,-3.029833,--:--
+1,United Kingdom,Cwmbran,United K,MB6AB C,MB6AB G,144.825000,DUP-,0.600000,DV,,,YES,Approximate,51.646083,-3.000500,--:--
+1,United Kingdom,Sheffield,United K,,,144.825000,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,53.474700,-1.568917,--:--
+1,United Kingdom,Colwyn Bay,United K,MB6MB C,MB6MB G,144.837500,DUP-,0.600000,DV,,,YES,Approximate,53.293200,-3.727633,--:--
+1,United Kingdom,Accrington,United K,MB6CF C,MB6CF G,144.850000,DUP-,0.600000,DV,,,YES,Approximate,53.772900,-2.393400,--:--
+1,United Kingdom,St Austell,United K,MB6CC C,MB6CC G,144.850000,DUP-,0.600000,DV,,,YES,Approximate,50.384533,-4.853367,--:--
+1,United Kingdom,Swansea,United K,,,144.850000,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,51.725367,-3.858800,--:--
+1,United Kingdom,Barry,United K,MB6BA C,MB6BA G,144.862500,DUP-,0.600000,DV,,,YES,Approximate,51.422150,-3.270217,--:--
+1,United Kingdom,Skegness,United K,MB6CY C,MB6CY G,144.862500,DUP-,0.600000,DV,,,YES,Exact,53.160500,0.321050,--:--
+1,United Kingdom,Haslingden,Cribden,MB6RO,,144.887500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,53.710000,-2.310000,--:--
+1,United Kingdom,Alfreton,Derbyshi,MB7IAT,,144.900000,DUP-,0.600000,FM,TSQL,77.0Hz,YES,Approximate,53.100000,-1.380000,--:--
+1,United Kingdom,Harpenden,United K,MB7IHA,,144.912500,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,51.841400,-0.314900,--:--
+1,United Kingdom,Manchester,United K,,,144.912500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,45.688250,-122.610367,--:--
+1,United Kingdom,Allendale,United K,MB7IAE,,144.962500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,54.896833,-2.255017,--:--
+1,United Kingdom,Horncastle,United K,MB7IGH,,144.962500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,53.207900,-0.105883,--:--
+1,United Kingdom,Peterlee,County D,MB7IZR,,144.962500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,54.760000,-1.340000,--:--
+1,United Kingdom,Barry,Bristol,,,145.212500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,51.399750,-3.282583,--:--
+1,United Kingdom,West Drayton,Heathrow,MB7ICW,,145.212500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Exact,51.506000,-0.475833,--:--
+1,United Kingdom,Boston,United K,MB7IIG,,145.237500,DUP-,0.600000,FM,TSQL,71.9Hz,YES,Approximate,52.923400,-0.182517,--:--
+1,United Kingdom,Mold (Y Wyddgrug,United K,MB7IDC,,145.237500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,53.167200,-3.141900,--:--
+1,United Kingdom,Accrington,United K,MB7INM,,145.287500,DUP-,0.600000,FM,TSQL,82.5Hz,YES,Approximate,53.753600,-2.372167,--:--
+1,United Kingdom,Arisaig,United K,MB7IAR,,145.287500,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,56.910900,-5.840350,--:--
+1,United Kingdom,Newcastle-under-,United K,MB7IST,,145.287500,DUP-,0.600000,FM,TSQL,103.5Hz,YES,Approximate,53.020000,-2.290000,--:--
+1,United Kingdom,Southend On Sea,United K,MB7ISX,,145.287500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,51.540000,0.700000,--:--
+1,United Kingdom,Stirling,United K,MB7ISC,,145.287500,DUP-,0.600000,FM,TSQL,103.5Hz,YES,Approximate,56.089500,-3.926000,--:--
+1,United Kingdom,Welwyn Garden Ci,United K,MB7IWG,,145.287500,DUP-,0.600000,FM,TSQL,82.5Hz,YES,Approximate,51.815600,-0.208633,--:--
+1,United Kingdom,Ampthill,United K,MB7IDT,,145.337500,DUP-,0.600000,FM,TSQL,77.0Hz,YES,Approximate,52.027300,-0.495133,--:--
+1,United Kingdom,Cannock,United K,MB7IDP,,145.337500,DUP-,0.600000,FM,TSQL,103.5Hz,YES,Exact,52.696400,-1.980500,--:--
+1,United Kingdom,Lincoln,United K,MB7ILO,,145.337500,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,33.581200,-86.208850,--:--
+1,United Kingdom,Catton,United K,GB3NZ,,145.600000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,52.650000,1.290000,--:--
+1,United Kingdom,Cheddar,Mendip H,GB3WR,,145.600000,DUP-,0.600000,FM,TSQL,94.8Hz,YES,Approximate,51.308100,-2.721533,--:--
+1,United Kingdom,Elgin,United K,GB3SS,,145.600000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,57.610100,-2.965650,--:--
+1,United Kingdom,Langholm,United K,GB3AS,,145.600000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,55.111583,-2.933450,--:--
+1,United Kingdom,Limavady,United K,GB3LY,,145.600000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Exact,55.114200,-6.915600,--:--
+1,United Kingdom,London,United K,GB3EL,,145.600000,DUP-,0.600000,FM,TONE,82.5Hz,YES,Exact,51.532700,0.040083,--:--
+1,United Kingdom,Markfield,United K,GB3CF C,GB3CF G,145.600000,DUP-,0.600000,DV,,,YES,Exact,52.692783,-1.282317,--:--
+1,United Kingdom,Whitby,United K,GB7RW C,GB7RW G,145.600000,DUP-,0.600000,DV,,,YES,Approximate,54.426300,-0.565550,--:--
+1,United Kingdom,Worthing,United K,GB3RW,,145.600000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,50.817867,-0.372867,--:--
+1,United Kingdom,Barnsley,United K,GB3NA,,145.612500,DUP-,0.600000,FM,TONE,71.9Hz,YES,Approximate,53.552600,-1.479717,--:--
+1,United Kingdom,Exeter,United K,GB3EW,,145.612500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.738700,-3.522467,--:--
+1,United Kingdom,Frinton-on-Sea,United K,GB3TE,,145.612500,DUP-,0.600000,FM,TONE,67.0Hz,YES,Exact,51.830383,1.247217,--:--
+1,United Kingdom,Livingston,United K,GB7LV C,GB7LV G,145.612500,DUP-,0.600000,DV,,,YES,Approximate,55.875700,-3.525067,--:--
+1,United Kingdom,Lochmaddy,United K,GB3EI,,145.612500,DUP-,0.600000,FM,TSQL,88.5Hz,YES,Exact,57.604583,-7.162200,--:--
+1,United Kingdom,Ludlow,United K,GB3VM,,145.612500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,52.309600,-2.719967,--:--
+1,United Kingdom,Northampton,United K,GB3TO C,GB3TO G,145.612500,DUP-,0.600000,DV,,,YES,Approximate,52.177100,-0.878267,--:--
+1,United Kingdom,Pembroke Dock,United K,GB3AP,,145.612500,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,51.750000,-4.810000,--:--
+1,United Kingdom,Southport,United K,GB3OA,,145.612500,DUP-,0.600000,FM,TONE,82.5Hz,YES,Approximate,53.647983,-3.000800,--:--
+1,United Kingdom,Stafford,United K,GB3SV,,145.612500,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,52.806683,-2.120650,--:--
+1,United Kingdom,Dover,United K,GB3KS,,145.625000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,51.144600,1.316783,--:--
+1,United Kingdom,East Grinstead,United K,GB3MH,,145.625000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,51.102200,-0.090850,--:--
+1,United Kingdom,Fraserburgh,United K,GB3NG,,145.625000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,57.602200,-2.032817,--:--
+1,United Kingdom,Helston,United K,GB3SI,,145.625000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.050483,-5.235650,--:--
+1,United Kingdom,Norwich,United K,GB3NB,,145.625000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,52.574683,1.331650,--:--
+1,United Kingdom,Nottingham,United K,GB3NF,,145.625000,DUP-,0.600000,FM,TSQL,77.0Hz,YES,Exact,52.985467,-1.120533,--:--
+1,United Kingdom,Paisley,United K,GB3PA,,145.625000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,55.911483,-4.591183,--:--
+1,United Kingdom,SNAEFELL IOM,United K,GB3GD,,145.625000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,54.260000,-4.460000,--:--
+1,United Kingdom,Thirsk,United K,GB3HG,,145.625000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,54.228900,-1.209433,--:--
+1,United Kingdom,Worcester,United K,GB3NW,,145.625000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,52.192600,-2.181550,--:--
+1,United Kingdom,Bath,United K,GB7SW C,GB7SW G,145.637500,DUP-,0.600000,DV,,,YES,Approximate,51.484000,-2.166000,--:--
+1,United Kingdom,Chirk,United K,GB3VO,,145.637500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,52.950000,-3.040000,--:--
+1,United Kingdom,Fareham,United K,GB7RN C,GB7RN G,145.637500,DUP-,0.600000,DV,,,YES,Approximate,50.834300,-1.188367,--:--
+1,United Kingdom,Llandrindod Well,United K,GB3RA,,145.637500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,52.334200,-3.195017,--:--
+1,United Kingdom,South Shields,United K,GB3ZN,,145.637500,DUP-,0.600000,FM,TSQL,118.8Hz,YES,Approximate,54.990000,-1.440000,--:--
+1,United Kingdom,Stibb Cross,United K,GB3DN,,145.637500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.924583,-4.259050,--:--
+1,United Kingdom,Upper Largo,United K,GB7DE C,GB7DE G,145.637500,DUP-,0.600000,DV,,,YES,Approximate,56.232800,-2.910550,--:--
+1,United Kingdom,Dalry,United K,GB3AY,,145.650000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,55.729400,-4.762867,--:--
+1,United Kingdom,Disley,United K,GB3MN,,145.650000,DUP-,0.600000,FM,TONE,82.5Hz,YES,Approximate,53.329383,-2.041333,--:--
+1,United Kingdom,Ipswich,United K,GB3PO,,145.650000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,52.057300,1.197417,--:--
+1,United Kingdom,Kirkwall,United K,GB3OC,,145.650000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,58.988400,-3.024817,--:--
+1,United Kingdom,Selkirk,United K,GB3SB,,145.650000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,55.558300,-2.786850,--:--
+1,United Kingdom,Swindon,United K,GB3WH,,145.650000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,51.530700,-1.662717,--:--
+1,United Kingdom,Torquay,United K,GB3TR,,145.650000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,50.501900,-3.534983,--:--
+1,United Kingdom,Walkington,United K,GB3HS,,145.650000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,53.803783,-0.557617,--:--
+1,United Kingdom,Ballycastle,United K,GB3PK,,145.662500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,55.194683,-6.096417,--:--
+1,United Kingdom,Bristol,United K,GB3AA,,145.662500,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,51.591400,-2.539450,--:--
+1,United Kingdom,Corby,United K,GB3CO,,145.662500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,52.511200,-0.681983,--:--
+1,United Kingdom,Durham,United K,GB7PB C,GB7PB G,145.662500,DUP-,0.600000,DV,,,YES,Approximate,54.740000,-1.530000,--:--
+1,United Kingdom,Harlech,United K,GB3DW,,145.662500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,52.810000,-4.100000,--:--
+1,United Kingdom,Herne Bay,United K,GB7IC C,GB7IC G,145.662500,DUP-,0.600000,DV,,,YES,Approximate,51.361900,1.148050,--:--
+1,United Kingdom,Herne Bay,United K,GB3KI C,GB3KI G,145.662500,DUP-,0.600000,DV,,,YES,Approximate,51.361900,1.148050,--:--
+1,United Kingdom,Higher Poynton,United K,GB7AM C,GB7AM G,145.662500,DUP-,0.600000,DV,,,YES,Approximate,53.349983,-2.090000,--:--
+1,United Kingdom,Lapford,United K,GB3LZ,,145.662500,DUP-,0.600000,FM,TSQL,77.0Hz,YES,Approximate,50.880000,-3.770000,--:--
+1,United Kingdom,Southampton,United K,GB3SH,,145.662500,DUP-,0.600000,FM,TSQL,71.9Hz,YES,Approximate,50.900000,-1.330000,--:--
+1,United Kingdom,Stirling,United K,GB3FE,,145.662500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,56.107300,-3.845967,--:--
+1,United Kingdom,Barnsley,United K,GB7NA C,GB7NA C,145.675000,DUP-,0.600000,DV,,,YES,Approximate,53.552600,-1.479717,--:--
+1,United Kingdom,Cowbridge,United K,GB7RB C,GB7RB G,145.675000,DUP-,0.600000,DV,,,YES,Exact,51.455283,-3.419417,--:--
+1,United Kingdom,Lancaster,United K,GB3LD,,145.675000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,54.032500,-2.763183,--:--
+1,United Kingdom,Lerwick,United K,GB3LU,,145.675000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,60.144500,-1.206517,--:--
+1,United Kingdom,Much Wenlock,United K,GB3BX,,145.675000,DUP-,0.600000,FM,TONE,146.2Hz,YES,Approximate,52.561683,-2.626667,--:--
+1,United Kingdom,Perth,United K,GB3PR,,145.675000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,56.372500,-3.455050,--:--
+1,United Kingdom,Reading,United K,GB3RD,,145.675000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,51.519183,-1.201067,--:--
+1,United Kingdom,Washingley,United K,GB3PE,,145.675000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Exact,52.495883,-0.034550,--:--
+1,United Kingdom,Aberdeen,United K,GB7GD C,GB7GD G,145.687500,DUP-,0.600000,DV,,,YES,Approximate,57.153300,-2.184200,--:--
+1,United Kingdom,Crook,United K,GB3CD,,145.687500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,54.734900,-1.745250,--:--
+1,United Kingdom,Derby,United K,GB3DC,,145.687500,DUP-,0.600000,FM,TONE,71.9Hz,YES,Approximate,52.935383,-1.436050,--:--
+1,United Kingdom,Glasgow,United K,GB3KE,,145.687500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,55.915283,-4.307667,--:--
+1,United Kingdom,Grimsby,United K,GB7WA C,GB7WA G,145.687500,DUP-,0.600000,DV,,,YES,Approximate,53.520000,-0.100000,--:--
+1,United Kingdom,Morden,United K,GB3XP,,145.687500,DUP-,0.600000,FM,TONE,82.5Hz,YES,Approximate,51.380100,-0.183200,--:--
+1,United Kingdom,Northwich,United K,GB3SJ,,145.687500,DUP-,0.600000,FM,TSQL,103.5Hz,YES,Approximate,53.233000,-2.516400,--:--
+1,United Kingdom,Stranraer,United K,GB7DK,,145.687500,DUP-,0.600000,FM,TSQL,103.5Hz,YES,Approximate,54.878500,-5.064600,--:--
+1,United Kingdom,Weston-super-Mar,United K,GB3WE,,145.687500,DUP-,0.600000,FM,TSQL,94.8Hz,YES,Approximate,51.317283,-2.950633,--:--
+1,United Kingdom,Wickhambrook,United K,GB3EA,,145.687500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,52.190700,0.547183,--:--
+1,United Kingdom,Berwick-upon-Twe,United K,GB3BT,,145.700000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,55.817900,-2.084533,--:--
+1,United Kingdom,Blandford,United K,GB7CM,,145.700000,DUP-,0.600000,FM,TONE,71.9Hz,YES,Approximate,50.870700,-2.120733,--:--
+1,United Kingdom,Brecon,United K,GB3BB,,145.700000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,51.967600,-3.340567,--:--
+1,United Kingdom,Brill,United K,GB3VA,,145.700000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,51.819000,-1.049667,--:--
+1,United Kingdom,Buxton,United K,GB3HH,,145.700000,DUP-,0.600000,FM,TONE,71.9Hz,YES,Approximate,53.224983,-1.907867,--:--
+1,United Kingdom,Craignure,United K,GB3HI,,145.700000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,56.458183,-5.729700,--:--
+1,United Kingdom,Dufton,United K,GB3EV,,145.700000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,54.679783,-2.461967,--:--
+1,United Kingdom,Maidstone,United K,GB3KN,,145.700000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,51.308383,0.578333,--:--
+1,United Kingdom,Plymouth,United K,GB3WD,,145.700000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.375183,-4.138967,--:--
+1,United Kingdom,Beckenham,United K,GB7OK C,GB7OK G,145.712500,DUP-,0.600000,DV,,,YES,Approximate,51.408167,-0.025800,--:--
+1,United Kingdom,Carmarthen,United K,GB3FG,,145.712500,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,51.918700,-4.157333,--:--
+1,United Kingdom,Cwmbran,Dorallt,GB3YA,,145.712500,DUP-,0.600000,FM,TSQL,94.8Hz,YES,Approximate,51.649650,-3.031783,--:--
+1,United Kingdom,King's Lynn,United K,GB3KY,,145.712500,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,52.781383,0.479100,--:--
+1,United Kingdom,Manchester,United K,GB3MI C,GB3MI G,145.712500,DUP-,0.600000,DV,,,YES,Approximate,53.515300,-2.238217,--:--
+1,United Kingdom,Sanquhar,United K,GB3LA,,145.712500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,55.377383,-3.753133,--:--
+1,United Kingdom,Sidmouth,United K,GB3SW,,145.712500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.723483,-3.193117,--:--
+1,United Kingdom,Alton,United K,GB3SN,,145.725000,DUP-,0.600000,FM,TONE,71.9Hz,YES,Approximate,51.119800,-1.040200,--:--
+1,United Kingdom,Belfast,United K,GB3NI,,145.725000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,54.619483,-5.823933,--:--
+1,United Kingdom,Danbury,United K,GB3DA,,145.725000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Exact,51.715683,0.574417,--:--
+1,United Kingdom,Forfar,United K,GB3AG,,145.725000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,56.564483,-2.833067,--:--
+1,United Kingdom,Gateshead,United K,GB3TW,,145.725000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,54.952583,-1.605917,--:--
+1,United Kingdom,Gloucester,United K,GB3CG,,145.725000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,51.868300,-2.175450,--:--
+1,United Kingdom,Inverness,United K,GB3BI,,145.725000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Exact,57.513250,-4.537033,--:--
+1,United Kingdom,Lincoln,Lincoln,GB3LM,,145.725000,DUP-,0.600000,FM,TSQL,71.9Hz,YES,Approximate,53.234200,-0.536183,--:--
+1,United Kingdom,Roche,United K,GB3NC,,145.725000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.382083,-4.826317,--:--
+1,United Kingdom,Shipley,United K,GB3TP,,145.725000,DUP-,0.600000,FM,TSQL,82.5Hz,YES,Exact,53.826900,-1.802883,--:--
+1,United Kingdom,Stoke-on-Trent,United K,GB3VT C,GB3VT G,145.725000,DUP-,0.600000,DV,,,YES,Approximate,53.034583,-2.098367,--:--
+1,United Kingdom,Amersham,United K,GB3AL,,145.737500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,51.650200,-0.616767,--:--
+1,United Kingdom,Attleborough,United K,GB7NM C,GB7NM G,145.737500,DUP-,0.600000,DV,,,YES,Approximate,52.520000,0.970000,--:--
+1,United Kingdom,Fermanagh,United K,GB3CP,,145.737500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,54.270800,-7.272217,--:--
+1,United Kingdom,Hereford,United K,GB3ZA,,145.737500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,52.065883,-2.702133,--:--
+1,United Kingdom,Tamworth,United K,GB3TA,,145.737500,DUP-,0.600000,FM,TONE,67.0Hz,YES,Exact,52.641700,-1.690833,--:--
+1,United Kingdom,Weymouth,United K,GB3DR,,145.737500,DUP-,0.600000,FM,TONE,71.9Hz,YES,Exact,50.609917,-2.454617,--:--
+1,United Kingdom,Carrickfergus,United K,GB7NI C,GB7NI G,145.750000,DUP-,0.600000,DV,,,YES,Approximate,54.763800,-5.846333,--:--
+1,United Kingdom,Corbridge,United K,GB3HA,,145.750000,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,55.033283,-2.027567,--:--
+1,United Kingdom,Crawley,United K,GB3WS,,145.750000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,51.076300,-0.157617,--:--
+1,United Kingdom,Driffield,United K,GB3YC,,145.750000,DUP-,0.600000,FM,TSQL,88.5Hz,YES,Approximate,54.109900,-0.446983,--:--
+1,United Kingdom,Folkestone,United K,GB3FK,,145.750000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,51.088200,1.173067,--:--
+1,United Kingdom,Motherwell,United K,GB3CS,,145.750000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,55.783183,-3.981100,--:--
+1,United Kingdom,Pontypridd,United K,GB3BC,,145.750000,DUP-,0.600000,FM,TONE,94.8Hz,YES,Approximate,51.611900,-3.303317,--:--
+1,United Kingdom,Royston,United K,GB3PI,,145.750000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,52.009800,-0.001833,--:--
+1,United Kingdom,Cold Ashby,United K,GB3EM,,145.762500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,52.380000,-1.050000,--:--
+1,United Kingdom,Duns,United K,GB3DU,,145.762500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,55.783100,-2.417317,--:--
+1,United Kingdom,Newbury,United K,GB3NE,,145.762500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,51.380400,-1.349033,--:--
+1,United Kingdom,Plymouth,United K,GB3PL,,145.762500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.375450,-4.142650,--:--
+1,United Kingdom,Richmond,United K,GB3IR,,145.762500,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,54.412300,-1.745717,--:--
+1,United Kingdom,Rochester,United K,GB3IK,,145.762500,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,51.403800,0.488883,--:--
+1,United Kingdom,Accrington,United K,GB3RF C,GB3RF G,145.775000,DUP-,0.600000,DV,,,YES,Approximate,53.740883,-2.372000,--:--
+1,United Kingdom,Airdrie,United K,GB7DA C,GB7DA G,145.775000,DUP-,0.600000,DV,,,YES,Approximate,55.885383,-3.992950,--:--
+1,United Kingdom,Banchory,United K,GB3GN,,145.775000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,57.017700,-2.359000,--:--
+1,United Kingdom,Clacton-on-Sea,United K,GB7TE C,GB7TE G,145.775000,DUP-,0.600000,DV,,,YES,Approximate,51.808983,1.214967,--:--
+1,United Kingdom,Exeter,United K,GB7ER,,145.775000,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.740000,-3.510000,--:--
+1,United Kingdom,Leamington Spa,United K,GB3WK,,145.775000,DUP-,0.600000,FM,TONE,67.0Hz,YES,Approximate,52.301300,-1.510683,--:--
+1,United Kingdom,London,United K,GB3NL,,145.775000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,51.652500,-0.081750,--:--
+1,United Kingdom,Newton Stewart,United K,GB3DG,,145.775000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,54.893600,-4.302850,--:--
+1,United Kingdom,Newtown,United K,GB3PW,,145.775000,DUP-,0.600000,FM,TONE,103.5Hz,YES,Approximate,52.477400,-3.399617,--:--
+1,United Kingdom,Omagh,Mullaghc,GB3WT,,145.775000,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,54.674300,-7.209083,--:--
+1,United Kingdom,Port Talbot,United K,GB3WW,,145.775000,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,51.628383,-3.761800,--:--
+1,United Kingdom,Stornoway,United K,GB3IG,,145.775000,DUP-,0.600000,FM,TONE,88.5Hz,YES,Approximate,58.180800,-6.584483,--:--
+1,United Kingdom,Bedford,United K,GB3BF,,145.787500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,52.151000,-0.476967,--:--
+1,United Kingdom,Flockton,United K,GB3YW,,145.787500,DUP-,0.600000,FM,TONE,82.5Hz,YES,Approximate,53.637783,-1.655117,--:--
+1,United Kingdom,Folkestone,United K,GB7FK C,GB7FK G,145.787500,DUP-,0.600000,DV,,,YES,Approximate,51.103183,1.213817,--:--
+1,United Kingdom,Kidderminster,United K,GB3KD,,145.787500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,52.400600,-2.252733,--:--
+1,United Kingdom,Lauder,United K,GB3LB,,145.787500,DUP-,0.600000,FM,TONE,118.8Hz,YES,Approximate,55.779983,-2.880000,--:--
+1,United Kingdom,Liskeard,United K,GB3JL,,145.787500,DUP-,0.600000,FM,TONE,77.0Hz,YES,Approximate,50.509600,-4.439300,--:--
+1,United Kingdom,Llandudno,United K,GB3GO,,145.787500,DUP-,0.600000,FM,TONE,110.9Hz,YES,Approximate,53.332283,-3.854817,--:--
+1,United Kingdom,Uckfield,United K,GB3EB,,145.787500,DUP-,0.600000,FM,TSQL,88.5Hz,YES,Approximate,50.945400,0.147017,--:--
+1,United Kingdom,Bermuda,United K,VP9RSB,,146.820000,DUP-,0.600000,FM,OFF,88.5Hz,YES,Approximate,32.303683,-64.768300,--:--
