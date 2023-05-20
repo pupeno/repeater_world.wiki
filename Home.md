@@ -1,5 +1,11 @@
 # Getting started
 
+***
+
+This document is out of date, but it'll be updated soon.
+
+***
+
 This should be a complete set of instructions to get RepeaterWorld up and running on your own computer. If something didn't work or it was missing and you figured it out, please update the docs.
 
 ## Install Docker
