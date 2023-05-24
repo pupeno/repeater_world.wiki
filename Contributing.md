@@ -5,84 +5,49 @@ Repeater World is a Ruby on Rails application, developed as a monolith, with HTM
 * The Rails Server.
 * The Tailwind CSS compiler.
 
-The PostgreSQL database, and all other services, will be run from a [docker-compose file](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml) that's distributed with the code.
+## Services
 
-## Install Docker
+The PostgreSQL database, and all other services, will be run from a [docker-compose file](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml) that's distributed with the code. Install docker by whatever mechanism you prefer, possibly going to https://www.docker.com/get-started and then run:
 
-### On Windows
+```bash
+docker-compose up
+``` 
 
-You can just install Docker Desktop from https://www.docker.com/get-started. Make sure it's running before you try to develop. If it's configured to not start on boot, it might not be running.
+to have all the dependency services up and running.
 
-### On MacOS
-
-TODO
-
-### On Linux
-
-TODO
-
-# PostgreSQL
-
-Even though we use a dockerized database, `pg` gem depends on libraries which come with Postgres installed on the host machine:
-
-# Windows
-
-Assuming that Postgres also needs to be installed on Linux (see Mac), it probably needs to be installed with:
-
-```
-sudo apt-get install libpq-dev
-```
-
-or similar, but note that I haven't tried this.
-
-# MacOS
-
-```
-brew install postgresql
-```
+Port 5000 is reserved for the Rails server, and all services will be run in non-standard ports starting at 5001 to avoid any conflicts with software you may already have on your machine.
 
 ## Ruby
 
-You need Ruby, [3.1.1 or so](https://github.com/flexpointtech/repeater_world/blob/main/.ruby-version).
+You need Ruby, [3.1.2 or so](https://github.com/flexpointtech/repeater_world/blob/main/.ruby-version). On Windows it's recommended that you use WSL and then pretend it's just a Linux. You should probably use a Ruby version manager like RVM or rbenv (and there are others).
 
-### On Windows
+## Non-ruby dependencies
 
-On Windows, the recommended way to install Ruby is to install the Windows Subsystem for Linux: https://docs.microsoft.com/en-us/windows/wsl/install
+Even though we use a dockerized database, `pg` gem depends on libraries which come with Postgres installed on the host machine.
 
-The recommended Linux to use is Ubuntu.
+On Windows use WSL and then follow the Linux instructions.
 
-To install Ruby, install [rbenv](https://github.com/rbenv/rbenv) using [rbenv-installer](https://github.com/rbenv/rbenv-installer#rbenv)
-
-### On MacOS
-
-???
-
-### On Linux
-
-???
-
-## Running for the first time
-
-First check out the code:
+On MacOS with Homebrew:
 
 ```bash
-git clone git@github.com:flexpointtech/repeater_world.git
-cd repeater_world
+brew install postgresql
 ```
+
+On Ubuntu Linux, It's likely something like:
+
+```bash
+sudo apt-get install libpq-dev
+```
+
+TODO: add other distros.
+
+## Getting things ready
 
 You first need to install dependencies:
 
 ```bash
 bundle install
 ```
-
-Now run the database (and any other services we may have added):
-
-```bash
-docker-compose up
-```
-
-That should leave PostgreSQL running on port 10401. The credentials can be found in [`docker-compose.yml`](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml)
 
 Create the databases:
 
@@ -99,8 +64,12 @@ rake db:migrate
 Generate sample data:
 
 ```bash
-rake db:seed
+rake generate_sample_data
 ```
+
+## Running
+
+That will create enough data for you to start playing, including repeaters, users, admins, etc. Take a look at the output of the command for the usernames and passwords of these users.
 
 Run the tests (or specs if you want to be fancy):
 
@@ -113,38 +82,25 @@ If all of that worked you are in good shape.
 Now run the server in development mode:
 
 ```bash
-./bin/dev
+rails server
 ```
 
-Once that's done starting up, you can go to http://localhost:10400 and you'll see your local version of RecruitesWTF running.
+Because we use Tailwind CSS, you also need to run the TailwindCSS compiler:
 
-`bin/dev` is a script that runs two commands using [foreman](https://github.com/ddollar/foreman) and reading [Procfile.dev](https://github.com/flexpointtech/repeater_world/blob/main/Procfile.dev), one is `rails server` which runs Rails itself and the other one is `rake tailwindcss:watch` which compiles the [TailwindCSS](https://tailwindcss.com/) CSS as you change them. The latter is technically not needed if you are not changing CSS, but we all forget to start it and spent half an hour wondering why the margin is not getting wider.
+```bash
+rails tailwindcss:watch
+```
 
-# Environment Variables
+If you want, you can run:
 
-## To configure the app.
+```bash
+.bin/dev
+```
 
-* `DATABASE_URL`: the full database url with credentials to connect to, only used in production.
-* `ALLOW_SAMPLE_DATA_GENERATION`: if it's `"true"`, generating sample data is allowed, something that blanks the database first. This should never be turned on in prod.
-* `DELIVER_EMAILS`: if it's `"true"` emails will be delivered normally, if not, the headers will be re-written to be delivered to `SAFE_EMAIL_DEST`.
-* `SAFE_EMAIL_DEST`: email address used in staging, review apps, dev, etc. that should receive emails when we are avoiding sending them to real users.
-* `GOOGLE_ANALYTICS_ID`: the ID of the Google Analytics stream. When absent, Google Analytics is not loaded (good for dev, testing, staging).
-* `FATHOM_ID`: the id to report analytics to Fathom. It's presence enables fathom.
-* `HELPSCOUT_BEACON_ID`: the id of the HelpScout beacon (the chat bubble). It's presence enables the beacon.
-* `SENTRY_DSN`: the DSN (aka key) for talking to Sentry for the backend end.
-* `SENTRY_DSN_FE`: the DSN (aka key) for talking to Sentry for the front end.
+which runs both, the Rails server and the TailwindCSS compiler in one go.
 
-## Defined by third parties and used
+As of now, you can go to http://localhost:5000 and use the application locally.
 
-These are [defined by render.com](https://render.com/docs/environment-variables):
+## Testing
 
-* `IS_PULL_REQUEST`: "true" if it's a pull request, that is, a review app.
-* `RENDER`: "true" if the application is running in render.com.
-* `RENDER_SERVICE_NAME`: the name of the service in render.com, this could be web, or queue or background job or something like that.
-
-These are [defined by github actions](https://docs.github.com/en/actions/learn-github-actions/environment-variables):
-* `CI`: always "true" while running in Github actions.
-
-These are [defined by Heroku](https://devcenter.heroku.com/articles/dyno-metadata):
-* `HEROKU_RELEASE_VERSION`: version number set by Heroku, it's used by Sentry (at least).
-* `HEROKU_APP_NAME`: application name set by Heroku, it's used by Sentry (at least).
+If you contribute any code, please write tests to it. Check the coverage and make sure it's high. We try to keep it above 90% but more important than the number is to cover everything that makes sense and make sure that everything is tested. Once your PR is merged to `main` it'll get automatically deployed to https://repeater.world without any further QA or checking.
