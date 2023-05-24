@@ -4,9 +4,9 @@ If you found a bug or have a feature request, please post it here: https://githu
 
 If you want to contribute, please read: https://github.com/flexpointtech/repeater_world/wiki/Contributing
 
-## Why does this exist?
+## Why does Repeater World exist?
 
-Because I couldn't find anything that quite did what I want and I found myself massaging data in spreadsheets way too
+Because I (Pablo, M0ONP, AC1DM) couldn't find anything that quite did what I want and I found myself massaging data in spreadsheets way too
 much. This should be easier and should be easier for everybody.
 
 I also believe that some information should be, so this project will be open source. I'll maintain it and host it, I'll
