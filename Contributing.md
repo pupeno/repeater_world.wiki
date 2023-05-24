@@ -5,11 +5,9 @@ Repeater World is a Ruby on Rails application, developed as a monolith, with HTM
 * The Rails Server.
 * The Tailwind CSS compiler.
 
-The PostgreSQL database, and all other services, will be run from a docker-compose file that's distributed with the code.
+The PostgreSQL database, and all other services, will be run from a [docker-compose file](https://github.com/flexpointtech/repeater_world/blob/main/docker-compose.yml) that's distributed with the code.
 
 ## Install Docker
-
-You need Docker.
 
 ### On Windows
 
@@ -17,13 +15,17 @@ You can just install Docker Desktop from https://www.docker.com/get-started. Mak
 
 ### On MacOS
 
-Even though we use a dockerized database, `pg` gem depends on libraries which come with Postgres installed on the host machine:
-
-```
-brew install postgresql
-```
+TODO
 
 ### On Linux
+
+TODO
+
+# PostgreSQL
+
+Even though we use a dockerized database, `pg` gem depends on libraries which come with Postgres installed on the host machine:
+
+# Windows
 
 Assuming that Postgres also needs to be installed on Linux (see Mac), it probably needs to be installed with:
 
@@ -32,6 +34,12 @@ sudo apt-get install libpq-dev
 ```
 
 or similar, but note that I haven't tried this.
+
+# MacOS
+
+```
+brew install postgresql
+```
 
 ## Ruby
 
