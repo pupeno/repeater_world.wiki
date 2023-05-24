@@ -9,6 +9,7 @@ These are all the environment variables that control the behavior of the app. So
 * `FATHOM_ID`: the id to report analytics to Fathom. It's presence enables fathom.
 * `SENTRY_DSN`: the DSN (aka key) for talking to Sentry for the backend end.
 * `SENTRY_DSN_FE`: the DSN (aka key) for talking to Sentry for the front end.
+* `POSTMARK_API_TOKEN`: token to send emails through [Postmark](https://postmarkapp.com/).
 
 ## Defined by third parties and used
 
