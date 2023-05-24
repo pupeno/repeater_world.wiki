@@ -67,6 +67,8 @@ Generate sample data:
 rake generate_sample_data
 ```
 
+Configure the local environment by copying `.env.local.example` to `.env.local` and changing any values that need changing. For example, for Google Maps to work, you'll need to obtain a Google Maps API key (it's free) and set `GOOGLE_MAPS_API_KEY` to it. You can find other environment variables in (Environment Variables)[https://github.com/flexpointtech/repeater_world/wiki/Environment-Variables]. 
+
 ## Running
 
 That will create enough data for you to start playing, including repeaters, users, admins, etc. Take a look at the output of the command for the usernames and passwords of these users.
