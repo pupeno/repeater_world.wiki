@@ -1,5 +1,7 @@
 This document is meant to be a complete set of instructions on how to contribute to Repeater World, including everything you need to know to get it up and running on your own computer. If the instructions here don't work, please update this document or report an issue to https://github.com/flexpointtech/repeater_world/issues. If you have any questions you can ask on https://github.com/flexpointtech/repeater_world/discussions.
 
+If you are not sure what you can help with, check out these issues: https://github.com/flexpointtech/repeater_world/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22
+
 Repeater World is a Ruby on Rails application, developed as a monolith, with HTML served from the server following the [Hotwire pattern](https://hotwired.dev). To develop you need to run:
 * A PostgreSQL database.
 * The Rails Server.
